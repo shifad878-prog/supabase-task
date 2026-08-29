@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supabase Storage</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+</head>
+
+<body class="bg-primary-subtle">
+    
+    <div class="container min-vh-100 d-flex justify-content-center align-items-center">
+
+        <div class="col-11 col-sm-9 col-md-7 col-lg-6 col-xl-5">
+
+            <div class="card shadow-lg border-0 rounded-4 p-4">
+
+                <!-- Heading -->
+                <div class="text-center mb-4">
+
+                    <div class="display-4 mb-3">
+                        ☁️
+                    </div>
+
+                    <h2 class="fw-bold">
+                        Upload Your Image
+                    </h2>
+
+                    <p class="text-secondary">
+                        Upload your image to Supabase Storage
+                    </p>
+
+                </div>
+
+
+                <!-- Upload Area -->
+                <div class="border border-2 border-primary rounded-4 p-4 text-center bg-light">
+
+                    <div class="display-5 mb-3">
+                        📸
+                    </div>
+
+                    <h5 class="fw-bold">
+                        Drag & Drop your image here
+                    </h5>
+
+                    <p class="text-secondary">
+                        or click below to browse your image
+                    </p>
+
+                    <label for="picture" class="btn btn-primary px-4">Browse Image</label>
+
+                    <input
+                        type="file" id="picture" class="d-none" ></div>
+
+                        <img src="" alt="" id="preview">
+
+
+                <!-- Upload Button -->
+                <button id="uploadBtn" class="btn btn-primary btn-lg w-100 mt-4">Upload Image</button>
+                <button id="updateBtn" class="btn btn-primary btn-lg w-100 mt-4">Update Image</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="bootstrap.js"></script>
+
+    <!-- JavaScript -->
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
